@@ -1,4 +1,4 @@
-# 🎵 Loudfy — Spotify-Clone Music Streaming App
+# 🎵 Loudfy — Music Streaming App
 
 A full-featured music streaming application built with React Native + Expo SDK 51 and Node.js backend.
 
