@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "loudfy",
+  "private_key_id": "b5d497634373965a22a3e6cf18be09eb34303486",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDEkmvu1jDWQEFl\nlg9zJwwnOPBjQfExP4Q/cI7bstDyb7PjC9LpDu7xfKb5D61eWuMC3eqD/afMX9rR\nHTqeQlDlHLPYFmQTtSskRbM1vFLL3SzR4nzx63lE6z3YuhmFOReja0K3Ty4+e352\nOMChlzkBKL52O+Mkn/bf2D5CfKItOsZuumSOpNUbw+B9f9LRQxAstt90msAHHm01\nyEUONIZFQuNIcbcjqHyySTnWos+WKUAMmjRTi5hlEZXMfWvuXOK2y0RfqqtlgbEA\nE9DNxfrpZ5mmkg5dOkNnTbtrgFXqCTkdN6xSAhmtUMxPwWY1+nXXxTf+nUC1vI8u\nRkjBgFppAgMBAAECggEADls88kcm7x2SGSZV77H69NS3VnckXirWe1/6swgoM1id\n/E0ABPZKqbeR+0/eOIKt9ebkFT/olNLYXfGYTHgpRSkXknEviHKbbsKqFW3budi9\nXgErC8EdTNUFzJG/l5JaoVxjVZTScAz1aL15hiO6WFUT3089kOPKSZbBv08vygU8\n3JDoEPjJdhZW/IlwsKyfBSpUvb9DYPa/Y7BqpGdRfd4sCNKl2wHHqG4o0KMdYWMX\ndBEOvhArs53Kp9BpMZW6ncnskM8meDxzLjrnTM2SPbpE6NqvsXoKYjp+G9G2Q43e\nkG4Xrpx0FTa8un0PwcE8Q7mDTlhRciRUoFg0tcOUXQKBgQDnXS4FhPqoxVQjlR4m\nRxTRXNey7lEG025GakVl0TuTBQRq4qwVuWrsbG1yX/UfR9OPB/iH1U5fM8svlGNV\nNL5R8knMb0Ed8EmqR/oQWjd1ycIjNUifEnnUg9fyz94ixb0E5SY4SdP0eMKQx08V\njTOHRnJndaL95mtQUBFUzcE6PQKBgQDZgNXrQkJnMgK7cGWjNaCCa01BPuYoz/NB\nhLZbCJzxvlEGms0dAWBi+35NMfILrzprGcZ1ja23/4xHw0v1V4l9nVt0ASHvXiBu\nOqgbys00xzDnPVWwaOi0p2Bs2gYvWRR2T2EOBFAtjss8I/Sheb3+lYHYBGQtIgH6\n9JKKEB9fnQKBgQDTYQp++HOaZk7tA3w8NI0Miup3C8zzk5AYvVcSIwtu0xKqJNZc\nMr9Bqf6ElK77GUBsWTfzwiqMSGHG4qeuXTXU4KwUH0E6/SIQdRo+fm5VKzQ3vqLO\n0q6EPsC5kri8xDRhmIpGuwzvOrVoWPAkHJGLcg1sAModdrts8PokpKd5cQKBgBXI\n1aQuisATPjrP0x45rM3jOWWjiyHjUhXp2OndPvrneO4Uax7QmHrRfaD1s6x/7HX1\nqu7zNccMDVzSrrTwA5FVRWelBWUYJF9l+JhwA4WZvcgrWH3GxCfz67B7VctAPNBs\nuufQfsdRWgG4CDR0IRdymgKszevHUDN2c4bofnvxAoGAE3XqywTEFvNwbLtjmmW0\nb+FjMpEL6E2qqNmVMkZu5U1mMaUzFJJbiYkPvneYLQ1kq864k86Y/MukCRuQqxhL\n7dY0FeV3d3Q6fiynNCXx79Wuzt8s0jGOU7LHQ+nxK7+1TrGAg9qc9qPtY6HztezA\n2Fs/NPQ3i/gYtvkHenNHBEk=\n-----END PRIVATE KEY-----\n",
+  "client_email": "loudfy@loudfy.iam.gserviceaccount.com",
+  "client_id": "107860543759759498163",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/loudfy%40loudfy.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

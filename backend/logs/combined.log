@@ -1,0 +1,16 @@
+2026-04-16 21:25:48 [[32minfo[39m]: ✅ Redis connected
+2026-04-16 21:25:48 [[34mdebug[39m]: Executing (default): SELECT 1+1 AS result
+2026-04-16 21:25:48 [[32minfo[39m]: ✅ MySQL connected successfully
+2026-04-16 21:25:48 [[32minfo[39m]: 🚀 Loudfy API running on port 5000
+2026-04-16 21:49:02 [[32minfo[39m]: ✅ Redis connected
+2026-04-16 21:49:02 [[34mdebug[39m]: Executing (default): SELECT 1+1 AS result
+2026-04-16 21:49:02 [[32minfo[39m]: ✅ MySQL connected successfully
+2026-04-16 21:49:02 [[32minfo[39m]: 🚀 Loudfy API running on port 5000
+2026-04-16 22:43:48 [[32minfo[39m]: ✅ Redis connected
+2026-04-16 22:43:48 [[34mdebug[39m]: Executing (default): SELECT 1+1 AS result
+2026-04-16 22:43:48 [[32minfo[39m]: ✅ MySQL connected successfully
+2026-04-16 22:43:48 [[32minfo[39m]: 🚀 Loudfy API running on port 5000
+2026-04-16 23:44:18 [[32minfo[39m]: ✅ Redis connected
+2026-04-16 23:44:21 [[34mdebug[39m]: Executing (default): SELECT 1+1 AS result
+2026-04-16 23:44:21 [[32minfo[39m]: ✅ MySQL connected successfully
+2026-04-16 23:44:21 [[32minfo[39m]: 🚀 Loudfy API running on port 5000
